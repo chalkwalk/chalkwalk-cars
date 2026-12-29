@@ -1,7 +1,7 @@
 # A full-size V8 crew-cab pickup truck, 5.10 m x 2.02 m x 1.70 m (lifted stance, ~80% body height);
 # wheelbase 3.20 m, track 1.72 m, 31" all-terrain wheels (tyre r = 0.395 m, 0.15 m arch gap).
 # Built by build.sh into car_truck.glb (common.sculta goes in front).
-# Proportioned by a reference mesh, blue-pickup-truck.glb, which is not included (README, "Where the shapes come from"),
+# Proportioned by a reference model from mint.gg (CC0), blue-pickup-truck.glb, which is not included,
 # panelled from one hollow 12 mm skin with a recessed open cargo bed.
 
 def zc(z0, zb) = z0 + 0.68 * (zb - z0)

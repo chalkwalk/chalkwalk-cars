@@ -50,6 +50,9 @@ The sources are [Sculta](https://github.com/wrong-nebula/sculta) (MIT), run by i
 ## Where the shapes come from
 
 No car here is a copy of a real one, and none carries a maker's name or badge. Lengths, wheelbases, tracks and tyres are those usual for each
-class. The proportions of three (`gt`, `rally`, `truck`) were set beside reference meshes that are not included here; the surfaces are their own.
+class. The proportions of three (`gt`, `rally`, `truck`) were set beside models from
+[mint.gg](https://mint.gg)'s free collection (CC0 1.0), which are not included; the surfaces are their own.
+
+**Thanks** to mint.gg for the inspiration.
 
 MIT licence.

@@ -1,7 +1,7 @@
 # A widebody 4-door AWD rally sedan, 4.42 m x 1.88 m (over boxed arches) x 1.45 m;
 # wheelbase 2.56 m, track 1.56 m, 18" gold 12-spoke rally wheels (tyre r = 0.320 m).
 # Built by build.sh into car_rally.glb (common.sculta goes in front).
-# Proportioned by a reference mesh, rally-sedan.glb, which is not included (README, "Where the shapes come from"),
+# Proportioned by a reference model from mint.gg (CC0), rally-sedan.glb, which is not included,
 # panelled from one hollow 12 mm skin so every shut gap is clean and non-overlapping.
 
 def zc(z0, zb) = z0 + 0.68 * (zb - z0)

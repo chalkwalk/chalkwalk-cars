@@ -1,7 +1,7 @@
 # A front-engined V12 grand tourer coupé, 4.68 m x 1.94 m (over rear haunches) x 1.31 m;
 # wheelbase 2.78 m, track 1.62 m, 20" forged split-Y wheels (tyre r = 0.345 m).
 # Built by build.sh into car_gt.glb (common.sculta goes in front).
-# Proportioned by a reference mesh, grand-tourer-coupe.glb, which is not included (README, "Where the shapes come from"),
+# Proportioned by a reference model from mint.gg (CC0), grand-tourer-coupe.glb, which is not included,
 # panelled from one hollow 12 mm skin so every shut gap is clean and non-overlapping.
 
 def zc(z0, zb) = z0 + 0.68 * (zb - z0)
