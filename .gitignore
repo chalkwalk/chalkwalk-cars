@@ -1,0 +1,4 @@
+/build*/
+__pycache__/
+/src/.build_*
+/models/.build_*

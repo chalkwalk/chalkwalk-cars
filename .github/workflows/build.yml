@@ -1,0 +1,15 @@
+# Every model whole. (Building them needs Sculta, so that is done by hand.)
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  models:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tests/check_models.py
